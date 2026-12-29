@@ -1,0 +1,12 @@
+{
+  "playabilityStatus": {"status": "OK"},
+  "videoDetails": {
+    "videoId": "dQw4w9WgXcQ",
+    "title": "Finished broadcast",
+    "isLive": false,
+    "isLiveContent": true
+  },
+  "streamingData": {
+    "hlsManifestUrl": "https://manifest.googlevideo.com/api/manifest/hls_variant/fixture?id=secret&sig=abcdef"
+  }
+}

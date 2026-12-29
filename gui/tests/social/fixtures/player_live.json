@@ -1,0 +1,12 @@
+{
+  "playabilityStatus": {"status": "OK"},
+  "videoDetails": {
+    "videoId": "aVAO2wSUsPo",
+    "title": "Fixture live camera",
+    "isLive": true,
+    "isLiveContent": true
+  },
+  "streamingData": {
+    "hlsManifestUrl": "https://manifest.googlevideo.com/api/manifest/hls_variant/fixture?id=secret&expire=1234&ip=203.0.113.9&sig=abcdef"
+  }
+}

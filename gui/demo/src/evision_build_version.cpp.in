@@ -1,0 +1,12 @@
+// GENERATED at configure time from this template (gui/demo/CMakeLists.txt,
+// configure_file) — never edit the generated file.
+#include "Version.h"
+
+namespace evision {
+
+QString appVersion()
+{
+    return QStringLiteral("v@EVISION_VERSION@");
+}
+
+} // namespace evision
